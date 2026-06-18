@@ -1,3 +1,5 @@
+Name: R Dhaksesh
+
 # Notification Microservice
 
 A scalable, decoupled notification microservice built with **Kafka**, **Node.js**, **Redis**, and **NodeMailer** supporting multi-channel delivery.
